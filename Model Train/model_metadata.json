@@ -1,0 +1,68 @@
+{
+  "interval_log_radius": {
+    "buy": 0.5153949379567084,
+    "rent": 0.5074461778064379
+  },
+  "test_metrics": [
+    {
+      "Sector": "BUY",
+      "R2": 0.6192769586254261,
+      "MAE_EGP": 1418055.7067211478,
+      "MAPE_%": 21.316722773249637,
+      "WAPE_%": 19.286073560167065
+    },
+    {
+      "Sector": "RENT",
+      "R2": 0.7221936737232444,
+      "MAE_EGP": 11162.320336950019,
+      "MAPE_%": 21.605475015152212,
+      "WAPE_%": 19.43903427343376
+    }
+  ],
+  "numeric_base": [
+    "lat",
+    "lon",
+    "bedrooms",
+    "bathrooms",
+    "area_value"
+  ],
+  "categorical_cols": [
+    "city",
+    "town",
+    "district",
+    "subdistrict",
+    "completion_status",
+    "furnished",
+    "listing_level"
+  ],
+  "feature_cols": [
+    "lat",
+    "lon",
+    "bedrooms",
+    "bathrooms",
+    "area_value",
+    "city",
+    "town",
+    "district",
+    "subdistrict",
+    "completion_status",
+    "furnished",
+    "listing_level"
+  ],
+  "hubs": {
+    "downtown": [
+      30.0444,
+      31.2357
+    ],
+    "new_cairo": [
+      30.0254,
+      31.4913
+    ],
+    "zayed": [
+      30.044,
+      30.985
+    ]
+  },
+  "xgboost_version": "3.4.1",
+  "sklearn_version": "1.9.1"
+}

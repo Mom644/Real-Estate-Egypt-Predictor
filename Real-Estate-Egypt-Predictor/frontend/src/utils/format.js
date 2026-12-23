@@ -1,0 +1,8 @@
+const compactFmt = new Intl.NumberFormat('en', { notation: 'compact', maximumFractionDigits: 1 })
+const intFmt = new Intl.NumberFormat('en', { maximumFractionDigits: 0 })
+export const compact = (v) => (v == null ? '—' : compactFmt.format(v))
+export const int = (v) => (v == null ? '—' : intFmt.format(v))
+export const egp = (v) => (v == null ? '—' : `${intFmt.format(v)} EGP`)
+export const egpCompact = (v) => (v == null ? '—' : `${compactFmt.format(v)} EGP`)
+export const label = (v) => (v === 'Unknown' ? 'Not specified' : v)
+export const trunc = (s, n = 22) => (String(s).length > n ? String(s).slice(0, n - 1) + '…' : s)

@@ -1,0 +1,14 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+pandas>=2.2
+numpy>=1.26
+scikit-learn==1.9.1
+xgboost==3.4.1
+joblib>=1.4
+pyodbc>=5.1
+python-dotenv>=1.0
+# tests
+pytest>=8.0
+httpx>=0.27
+pyarrow>=15
